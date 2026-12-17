@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-live-mv-0781-0800",
+  "kind": "live",
+  "mode": "child",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-live-mv-0781-0800/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-live-mv-0781-0800/",
+  "status": "planned"
+}
